@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "version": "1.7",
-  "channel": "Stable",
+  "channel": "Nightly",
   "_channelOptions": ["Stable", "Beta", "Nightly"],
   "isNightly": false,
   "forceUpdate": false,
