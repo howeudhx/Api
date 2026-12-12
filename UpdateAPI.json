@@ -2,7 +2,7 @@
   "enabled": true,
   "version": "1.7",
   "channel": "Stable",
-  "_channelOptions": ["Update", "Stable", "Beta", "Nightly"],
+  "_channelOptions": ["Stable", "Beta", "Nightly"],
   "isNightly": false,
   "forceUpdate": false,
   "downloadUrl": "",
