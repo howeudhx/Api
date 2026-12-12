@@ -1,9 +1,9 @@
 {
-  "version": "2",
+  "version": "1.7",
   "channel": "nightly",
-  "isNightly": true,
-  "forceUpdate": false,
-  "downloadUrl": "https://github.com/<user>/<repo>/releases/download/v2-nightly/app-release.apk",
-  "title": "v2 Nightly Build",
-  "notes": "ทดสอบฟีเจอร์ใหม่และแก้บั๊กเบื้องต้น อาจมีจุดที่ยังไม่เสถียร"
+  "isNightly": false,
+  "forceUpdate": true,
+  "downloadUrl": "Tests",
+  "title": "v1.7 update",
+  "notes": "New Released"
 }
