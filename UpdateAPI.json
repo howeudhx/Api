@@ -4,7 +4,7 @@
   "channel": "Update",
   "isNightly": false,
   "forceUpdate": false,
-  "downloadUrl": "https://github.com/<user>/<repo>/releases/download/v2-nightly/app-release.apk",
+  "downloadUrl": "",
   "title" : "Test",
   "notes": "Test Anagin"
 }
