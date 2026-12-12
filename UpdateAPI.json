@@ -1,9 +1,9 @@
 {
-  "enabled": false,
+  "enabled": true,
   "version": "1.7",
-  "channel": "Update",
+  "channel": "Beta",
   "isNightly": false,
-  "forceUpdate": true,
+  "forceUpdate": false,
   "downloadUrl": "https://github.com/<user>/<repo>/releases/download/v2-nightly/app-release.apk",
   "title" : "Test",
   "notes": "Test Anagin"
