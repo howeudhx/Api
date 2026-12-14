@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "version": "2.0",
-  "channel": "Beta",
+  "channel": "Nightly",
   "_channelOptions": ["Stable", "Beta", "Nightly"],
-  "isNightly": false,
+  "isNightly": true,
   "forceUpdate": false,
   "downloadUrl": "",
-  "title": "Test",
-  "notes": "Test Anagin"
+  "title": "Api Update",
+  "notes": "Add Performance api and optimize a AutoMIX now less ram use💜"
 }
