@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "version": "2.0",
   "channel": "Nightly",
   "_channelOptions": ["Stable", "Beta", "Nightly"],
