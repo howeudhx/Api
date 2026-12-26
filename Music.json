@@ -1,4 +1,3 @@
-
 [
   {
     "Id": "Old Version",
@@ -6,7 +5,11 @@
     "Device": "ALL",
     "Exp": true,
     "IssueDate": "2026-12-07T13:30:00+07:00",
-    "ExpireDate": null
+    "ExpireDate": null,
+    "Message": {
+      "Head": "เวอร์ชันเก่าหมดอายุแล้ว",
+      "Description": "กรุณาอัปเดตเป็นเวอร์ชันล่าสุดเพื่อใช้งานต่อ"
+    }
   },
   {
     "Id": "ADMIN:Zb3TuW8oGfN1sKa6HrDx5Q",
@@ -14,7 +17,8 @@
     "Device": "ALL",
     "Exp": false,
     "IssueDate": "2026-12-07T13:30:00+07:00",
-    "ExpireDate": null
+    "ExpireDate": null,
+    "Message": null
   },
   {
     "Id": "KAWNEW|VVIP:mC9yPe5LvA2jUq7XtBn4gw",
@@ -25,7 +29,11 @@
     ],
     "Exp": false,
     "IssueDate": "2026-12-07T13:30:00+07:00",
-    "ExpireDate": "2030-12-11T23:40:22+07:00"
+    "ExpireDate": "2030-12-11T23:40:22+07:00",
+    "Message": {
+      "Head": "รหัส VVIP หมดอายุแล้ว",
+      "Description": "อายุการใช้งานของคุณสิ้นสุดลงแล้ว กรุณาติดต่อแอดมินเพื่อต่ออายุ"
+    }
   },
   {
     "IdFree": "KAWNEWFREE:30days",
@@ -33,6 +41,10 @@
     "Device": "ALL",
     "Exp": false,
     "IssueDate": "2026-12-09T21:23:00+07:00",
-    "ExpireDate": "2027-01-09T21:23:00+07:00"
+    "ExpireDate": "2027-01-09T21:23:00+07:00",
+    "Message": {
+      "Head": "ช่วงทดลองใช้ฟรีหมดอายุแล้ว",
+      "Description": "ครบกำหนดทดลองใช้งาน 30 วันแล้ว กรุณาอัปเกรดเป็น VVIP เพื่อใช้งานต่อ"
+    }
   }
 ]
