@@ -28,7 +28,7 @@
     "ExpireDate": "2030-12-11T23:40:22+07:00"
   },
   {
-    "Id": "KAWNEWFREE:30days",
+    "IdFree": "KAWNEWFREE:30days",
     "Version": "1.5",
     "Device": "ALL",
     "Exp": false,
